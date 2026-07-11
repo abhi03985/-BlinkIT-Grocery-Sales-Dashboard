@@ -95,7 +95,7 @@ An interactive **Microsoft Excel Dashboard** built using the **BlinkIT Grocery S
 
 <div align="center">
 
-### ⭐ If you found this project helpful, consider giving it a Star!
+
 
 Made with ❤️ by **Abhinav Verma**
 
