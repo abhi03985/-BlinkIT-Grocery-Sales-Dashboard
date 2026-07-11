@@ -2,13 +2,15 @@
 
 # 🛒 BlinkIT Grocery Sales Dashboard
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&pause=1000&color=F4B400&center=true&vCenter=true&width=700&lines=Excel+Dashboard+Project;BlinkIT+Sales+Analysis;Interactive+Business+Insights;Data+Analytics+Portfolio" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=F4B400&center=true&vCenter=true&width=700&lines=Interactive+Excel+Dashboard;Business+Insights+using+Excel;Data+Analytics+Project;BlinkIT+Sales+Analysis" />
 
 <p>
-<img src="https://img.shields.io/badge/Excel-Dashboard-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Analysis-Excel-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME/BlinkIT-Grocery-Dashboard?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Analysis-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Dashboard-Interactive-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge"/>
+
 </p>
 
 </div>
@@ -18,128 +20,83 @@
 # 📊 Dashboard Preview
 
 <p align="center">
-<img src="dashboard.png" width="100%">
+<img src="./Dashboard.png" width="95%">
 </p>
 
----
+## 📌 Project Overview
 
-# 🚀 Project Overview
-
-This project presents an **interactive Excel dashboard** built using the BlinkIT Grocery Sales dataset. The dashboard transforms raw sales data into meaningful business insights using **Pivot Tables, Pivot Charts, Slicers, KPI Cards, and Excel Visualization techniques**.
-
-It enables users to analyze sales performance, outlet characteristics, product categories, customer ratings, and business trends through an intuitive interface.
+An interactive **Microsoft Excel Dashboard** built using the **BlinkIT Grocery Sales Dataset**. It transforms raw sales data into actionable business insights through **Pivot Tables, Pivot Charts, KPI Cards, Slicers, Conditional Formatting, and Dynamic Visualizations**.
 
 ---
 
-# 📌 Key KPIs
+## 📈 Key Performance Indicators
 
 | KPI | Value |
-|------|-------|
+|:----|------:|
 | 💰 Total Sales | **$1.20M** |
-| 📦 Total Items | **8523** |
+| 📦 Total Items | **8,523** |
 | 💵 Average Sales | **$141** |
 | ⭐ Average Rating | **4.0** |
 
 ---
 
-# 📈 Dashboard Features
+## ✨ Dashboard Highlights
 
-✅ Dynamic KPI Cards
+✔ Interactive Slicers
 
-✅ Interactive Slicers
+✔ KPI Cards
 
-✅ Pivot Tables
+✔ Sales Trend Analysis
 
-✅ Pivot Charts
+✔ Outlet Performance
 
-✅ Donut Charts
+✔ Item Category Analysis
 
-✅ Bar Charts
+✔ Fat Content Analysis
 
-✅ Outlet Performance Analysis
+✔ Outlet Size Distribution
 
-✅ Item Category Analysis
+✔ Outlet Location Comparison
 
-✅ Fat Content Analysis
-
-✅ Outlet Size Distribution
-
-✅ Outlet Location Comparison
+✔ Dynamic Pivot Charts
 
 ---
 
-# 🔍 Business Insights
+## 💡 Key Insights
 
-📌 Tier 3 outlets generated the highest revenue.
-
-📌 Fruits & Vegetables and Snack Foods contribute the largest share of sales.
-
-📌 Medium-sized outlets outperform Small outlets.
-
-📌 Regular Fat products generate more revenue than Low Fat items.
-
-📌 Supermarket Type 1 records the highest sales.
-
-📌 Sales peaked during the 2018 establishment year.
+- 🥇 Tier 3 outlets generated the highest revenue.
+- 🛍 Fruits & Vegetables and Snack Foods contributed the most sales.
+- 🏪 Supermarket Type 1 achieved the highest sales.
+- 📍 Medium-sized outlets performed better overall.
+- 📅 Sales reached their peak in **2018**.
+- 🥛 Regular Fat products generated more revenue than Low Fat products.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=excel" />
-
-Microsoft Excel • Pivot Tables • Pivot Charts • Slicers • Conditional Formatting • Dashboard Design
-
-</p>
+`Microsoft Excel` • `Pivot Tables` • `Pivot Charts` • `Slicers` • `Conditional Formatting` • `Dashboard Design`
 
 ---
 
-# 📂 Dataset
+## 📂 Repository
 
-- Grocery Sales Data
-- Product Information
-- Outlet Details
-- Sales Performance
-- Customer Ratings
-
----
-
-# 📷 Dashboard Modules
-
-- 📊 Sales Overview
-- 🥗 Fat Content Analysis
-- 🛍 Item Type Performance
-- 🏪 Outlet Size Analysis
-- 📍 Outlet Location Analysis
-- 📅 Outlet Establishment Trend
-- ⭐ Rating Summary
-
----
-
-# ⭐ If you like this project
-
-Give this repository a ⭐ and connect with me!
-
-<p align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
+```
+📦 BlinkIT-Grocery-Sales-Dashboard
+ ┣ 📄 BlinkIT Grocery Data Excel.xlsx
+ ┣ 📄 BlinkIT-Grocery-Sales-Dashboard.xlsx
+ ┣ 🖼 Dashboard.png
+ ┣ 🖼 Dataset.png
+ ┣ 🖼 Sheet-Design.png
+ ┗ 📄 README.md
+```
 
 ---
 
 <div align="center">
 
-### Made with ❤️ by Abhinav Verma
+### ⭐ If you found this project helpful, consider giving it a Star!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4B400&height=120&section=footer"/>
+Made with ❤️ by **Abhinav Verma**
 
 </div>
